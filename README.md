@@ -74,4 +74,4 @@ For a configured output path `<name>.csv` (default `result-round2-1.csv`), the s
 2. **`<name>-ci.csv`** *(when `-R > 1`)*: Aggregated multi-seed means and 95% confidence intervals per configuration, including mean RBP and block counts for each blocking cause.
 3. **`<name>-slicer-occ.csv`**: Per-node slicer occupancy distribution (`Slicer capacity`, `Mean occupancy`, `Occupancy utilization`, `Peak occupancy mean/max`, `Saturation prob`, `Total activations mean`, `No-slicer blocks mean`, and `Occupancy PMF`).
 
-> **Tip:** Use a new `-o` filename (or archive old CSV files) before starting a fresh experiment batch to avoid appending rows to previous results.
+
